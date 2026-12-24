@@ -2,6 +2,8 @@
 
 > A crisis-support web app for domestic violence survivors, hidden inside a working calculator, news reader and weather app.
 
+**Live:** https://safehaven.marqlott.dev
+
 [![Next.js](https://img.shields.io/badge/Next.js-14_(Pages_Router)-000000?style=flat-square&logo=nextdotjs)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react)](https://react.dev/)
 [![Socket.io](https://img.shields.io/badge/Socket.io-v4.8-010101?style=flat-square&logo=socketdotio)](https://socket.io/)
